@@ -50,6 +50,13 @@ const teamLeaders = [
     prs: ['5K: 17:02', '10K: 34:48', 'Half Marathon: 1:15:05', 'Marathon: 2:32:38'],
     accomplishments: ['2019 NIRCA National Champion (Track 5K)', '2024 Olympic Marathon Trials Qualifier']
   },
+  {
+    name: 'Matt Loria - Web Developer and Athlete',
+    image: 'matt_loria',
+    description: 'Matt is originally from the Detroit, MI area and now lives in the Indianapolis area. He didn\'t run in high school; he was a soccer player before heading to Hanover College, where he primarily played Ultimate Frisbee. After graduating, Matt played elite-level Ultimate while also training in powerlifting and Olympic weightlifting. When the pandemic put Frisbee on hiatus, Matt discovered a passion for running, and his first major race was the 2021 Monumental Marathon. That marathon was supposed to be a one-and-done, but four more marathons later, it\'s safe to say it wasn\'t. Matt spent 11 years as a Software Engineer and Lead Software Engineer at SEP before moving into the role of People Development Partner, an in-house coach for SEP\'s employees. Outside of work and training, Matt built and maintains the WMTC website. He lives with his wife Chelsea, a Cardiac Surgeon at Community Hospital, and their German Shepherd, Ash.',
+    prs: ['Mile: 5:24', '5K: 18:30', '10K: 39:01', '10 Mile: 1:03:34', 'Half Marathon: 1:27:29', 'Marathon: 3:08:30'],
+    accomplishments: ['5x marathon finisher, starting with the 2021 Monumental Marathon', 'Member of the 1,000 lb club in powerlifting (Squat: 345, Bench: 225, Deadlift: 455)', '2021 Morse Lake Triathlon Fat Tire Division Winner, beating out 1 other competitor (his little brother)']
+  },
 ];
 
 export default teamLeaders;
